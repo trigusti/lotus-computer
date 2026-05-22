@@ -1,4 +1,4 @@
-﻿import ProductCard from '../../components/ProductCard'
+﻿import KatalogFilter from '../../components/KatalogFilter'
 import { products } from '../../lib/products'
 import Link from 'next/link'
 
@@ -17,7 +17,7 @@ export const metadata = {
 const faq = [
   {
     q: 'Apakah semua laptop bekas di sini bergaransi?',
-    a: 'Ya, semua unit laptop bekas yang kami jual sudah melalui pengecekan dan dilengkapi garansi resmi toko selama 2 minggu.',
+    a: 'Ya, semua unit laptop bekas yang kami jual sudah melalui pengecekan dan dilengkapi garansi resmi toko selama 3 bulan.',
   },
   {
     q: 'Bisa beli online dan dikirim ke luar Surabaya?',
@@ -46,7 +46,7 @@ export default function KatalogPage() {
             <span className="text-[#F59E0B]">Bergaransi Surabaya</span>
           </h1>
           <p className="text-white/60 text-lg max-w-2xl leading-relaxed">
-            Semua unit telah melalui pengecekan ketat dan dilengkapi garansi toko 2 minggu. Harga transparan, tanpa biaya tersembunyi.
+            Semua unit telah melalui pengecekan ketat dan dilengkapi garansi toko 3 bulan. Harga transparan, tanpa biaya tersembunyi.
           </p>
         </div>
       </section>
@@ -54,14 +54,7 @@ export default function KatalogPage() {
       {/* Grid produk */}
       <section className="py-16 bg-[#FAFAF8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between mb-8">
-            <p className="text-gray-500 text-sm">{products.length} produk tersedia</p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {products.map((product) => (
-              <ProductCard key={product.slug} product={product} />
-            ))}
-          </div>
+          <KatalogFilter products={products} />
 
           {/* CTA bawah */}
           <div className="mt-14 bg-[#0A1628] rounded-2xl p-8 text-center">
