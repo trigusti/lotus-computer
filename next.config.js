@@ -2,8 +2,8 @@
 const nextConfig = {
   output: 'export',
   trailingSlash: true,
-  basePath: '/lotuscomputer',
-  assetPrefix: '/lotuscomputer',
+  basePath: '/lotus-computer',
+  assetPrefix: '/lotus-computer',
   images: {
     unoptimized: true,
     remotePatterns: [

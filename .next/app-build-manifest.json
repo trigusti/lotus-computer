@@ -1,81 +1,81 @@
 {
   "pages": {
     "/not-found": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
+      "static/chunks/webpack-af93ed14f538e3f9.js",
       "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
+      "static/chunks/117-00c7a92a816c654d.js",
       "static/chunks/main-app-77fe3bd868868999.js",
-      "static/chunks/972-ad7c10c0d299dda1.js",
+      "static/chunks/972-0bd5b5674463db41.js",
       "static/chunks/app/not-found-29e3bf4a355e7d8b.js"
     ],
     "/_not-found/page": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
+      "static/chunks/webpack-af93ed14f538e3f9.js",
       "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
+      "static/chunks/117-00c7a92a816c654d.js",
       "static/chunks/main-app-77fe3bd868868999.js",
       "static/chunks/app/_not-found/page-c1bbe1b4bc8170a6.js"
     ],
     "/layout": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
+      "static/chunks/webpack-af93ed14f538e3f9.js",
       "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
+      "static/chunks/117-00c7a92a816c654d.js",
       "static/chunks/main-app-77fe3bd868868999.js",
       "static/css/389f2e13edcdab93.css",
-      "static/chunks/972-ad7c10c0d299dda1.js",
+      "static/chunks/972-0bd5b5674463db41.js",
       "static/chunks/app/layout-cfb157539d5602de.js"
     ],
     "/laptop-bekas/page": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
+      "static/chunks/webpack-af93ed14f538e3f9.js",
       "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
+      "static/chunks/117-00c7a92a816c654d.js",
       "static/chunks/main-app-77fe3bd868868999.js",
-      "static/chunks/972-ad7c10c0d299dda1.js",
-      "static/chunks/878-5a325bc650517967.js",
-      "static/chunks/app/laptop-bekas/page-2dedc775e355080a.js"
-    ],
-    "/laptop-bekas/[slug]/page": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
-      "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
-      "static/chunks/main-app-77fe3bd868868999.js",
-      "static/chunks/972-ad7c10c0d299dda1.js",
-      "static/chunks/878-5a325bc650517967.js",
-      "static/chunks/app/laptop-bekas/[slug]/page-fad0c0b0081b1472.js"
+      "static/chunks/972-0bd5b5674463db41.js",
+      "static/chunks/878-da4616796c4b2b40.js",
+      "static/chunks/app/laptop-bekas/page-f862252f8570041b.js"
     ],
     "/kontak/page": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
+      "static/chunks/webpack-af93ed14f538e3f9.js",
       "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
+      "static/chunks/117-00c7a92a816c654d.js",
       "static/chunks/main-app-77fe3bd868868999.js",
-      "static/chunks/972-ad7c10c0d299dda1.js",
+      "static/chunks/972-0bd5b5674463db41.js",
       "static/chunks/app/kontak/page-e6202e44f7f6a7a3.js"
     ],
-    "/tentang-kami/page": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
+    "/laptop-bekas/[slug]/page": [
+      "static/chunks/webpack-af93ed14f538e3f9.js",
       "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
+      "static/chunks/117-00c7a92a816c654d.js",
       "static/chunks/main-app-77fe3bd868868999.js",
-      "static/chunks/972-ad7c10c0d299dda1.js",
-      "static/chunks/878-5a325bc650517967.js",
-      "static/chunks/app/tentang-kami/page-85754197ec6d9d5e.js"
-    ],
-    "/page": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
-      "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
-      "static/chunks/main-app-77fe3bd868868999.js",
-      "static/chunks/972-ad7c10c0d299dda1.js",
-      "static/chunks/878-5a325bc650517967.js",
-      "static/chunks/app/page-8ba003e0da1960a1.js"
+      "static/chunks/972-0bd5b5674463db41.js",
+      "static/chunks/878-da4616796c4b2b40.js",
+      "static/chunks/app/laptop-bekas/[slug]/page-e5487552a9206d2d.js"
     ],
     "/sewa-laptop/page": [
-      "static/chunks/webpack-800ac31c3f14184e.js",
+      "static/chunks/webpack-af93ed14f538e3f9.js",
       "static/chunks/fd9d1056-253d8695cd74475a.js",
-      "static/chunks/117-f3cb45c8652c3e96.js",
+      "static/chunks/117-00c7a92a816c654d.js",
       "static/chunks/main-app-77fe3bd868868999.js",
-      "static/chunks/972-ad7c10c0d299dda1.js",
-      "static/chunks/878-5a325bc650517967.js",
-      "static/chunks/app/sewa-laptop/page-176df9107d71163b.js"
+      "static/chunks/972-0bd5b5674463db41.js",
+      "static/chunks/878-da4616796c4b2b40.js",
+      "static/chunks/app/sewa-laptop/page-1134afa82147b568.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-af93ed14f538e3f9.js",
+      "static/chunks/fd9d1056-253d8695cd74475a.js",
+      "static/chunks/117-00c7a92a816c654d.js",
+      "static/chunks/main-app-77fe3bd868868999.js",
+      "static/chunks/972-0bd5b5674463db41.js",
+      "static/chunks/878-da4616796c4b2b40.js",
+      "static/chunks/app/page-a2347e4538ac6a3a.js"
+    ],
+    "/tentang-kami/page": [
+      "static/chunks/webpack-af93ed14f538e3f9.js",
+      "static/chunks/fd9d1056-253d8695cd74475a.js",
+      "static/chunks/117-00c7a92a816c654d.js",
+      "static/chunks/main-app-77fe3bd868868999.js",
+      "static/chunks/972-0bd5b5674463db41.js",
+      "static/chunks/878-da4616796c4b2b40.js",
+      "static/chunks/app/tentang-kami/page-544584f8456ccde6.js"
     ]
   }
 }
