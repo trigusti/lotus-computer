@@ -1,0 +1,756 @@
+# Tambahan Produk & Fitur -- Lotus Computer
+# Dokumen ini adalah instruksi tambahan untuk Claude Code.
+# Terapkan setelah website dari Prompt-lotus-computer.txt sudah jadi.
+
+---
+
+## A. RINGKASAN PERUBAHAN
+
+1. Tambah 18 produk baru di lib/products.js (6 merek x 3 produk)
+2. Buat folder dan file page.js untuk setiap produk baru di app/laptop-bekas/[slug]/
+3. Update halaman katalog (app/laptop-bekas/page.js) -- tambah sistem filter popup
+4. Update app/sitemap.js -- tambah 18 URL produk baru
+5. Tidak perlu ubah layout.js, Navbar, Footer, atau halaman lain
+
+---
+
+## B. 18 PRODUK BARU (lib/products.js)
+
+Tambahkan objek-objek berikut ke array products yang sudah ada.
+Produk yang sudah ada (ThinkPad E14 Gen2, MacBook Air M1, ASUS VivoBook 14) tetap, jangan hapus.
+
+---
+
+### LENOVO (3 produk baru)
+
+**L1 -- Lenovo IdeaPad Slim 3 15**
+- slug: lenovo-ideapad-slim3-15
+- nama: Lenovo IdeaPad Slim 3 15
+- merek: Lenovo
+- harga: 3800000
+- hargaTampil: "Rp 3.800.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: null
+- spesifikasi:
+  - prosesor: "Intel Core i5-1235U (Gen 12)"
+  - ram: "8 GB DDR4"
+  - storage: "512 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "15.6 inci FHD IPS"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 82%+"
+  - bobot: "1.65 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "Laptop serbaguna dengan layar 15.6 inci lega dan prosesor Gen 12 yang efisien. Storage 512 GB SSD memberi ruang lebih dari cukup untuk dokumen, foto, dan aplikasi sehari-hari."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Lenovo IdeaPad Slim 3 15. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=11", "picsum.photos/600/400?random=12", "picsum.photos/600/400?random=13"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**L2 -- Lenovo ThinkPad X1 Carbon Gen 9**
+- slug: lenovo-thinkpad-x1-carbon-gen9
+- nama: Lenovo ThinkPad X1 Carbon Gen 9
+- merek: Lenovo
+- harga: 9500000
+- hargaTampil: "Rp 9.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Premium"
+- spesifikasi:
+  - prosesor: "Intel Core i7-1165G7 (Gen 11)"
+  - ram: "16 GB LPDDR4x"
+  - storage: "512 GB SSD NVMe"
+  - tipePenyimpanan: "SSD"
+  - layar: "14 inci FHD IPS Anti-Glare"
+  - os: "Windows 11 Pro (Lisensi Asli)"
+  - baterai: "Health 87%+"
+  - bobot: "1.13 kg"
+  - generasiProsesor: "Intel Core i7"
+- deskripsi: "Laptop bisnis ultra-tipis flagship Lenovo. Bobot hanya 1.13 kg dengan RAM 16 GB dan prosesor i7 Gen 11 -- pilihan ideal untuk profesional yang sering mobile dan butuh performa tinggi tanpa kompromi."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Lenovo ThinkPad X1 Carbon Gen 9. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=14", "picsum.photos/600/400?random=15", "picsum.photos/600/400?random=16"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**L3 -- Lenovo ThinkPad L14 Gen 1**
+- slug: lenovo-thinkpad-l14-gen1
+- nama: Lenovo ThinkPad L14 Gen 1
+- merek: Lenovo
+- harga: 3200000
+- hargaTampil: "Rp 3.200.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Terlaris"
+- spesifikasi:
+  - prosesor: "Intel Core i5-10210U (Gen 10)"
+  - ram: "8 GB DDR4"
+  - storage: "256 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "14 inci FHD IPS"
+  - os: "Windows 10 Pro (Lisensi Asli)"
+  - baterai: "Health 80%+"
+  - bobot: "1.69 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "ThinkPad seri L -- laptop bisnis tangguh dengan harga yang lebih terjangkau. Keyboard ergonomis khas ThinkPad, port lengkap, dan build quality kokoh untuk kebutuhan kerja dan kuliah harian."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Lenovo ThinkPad L14 Gen 1. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=17", "picsum.photos/600/400?random=18", "picsum.photos/600/400?random=19"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+---
+
+### MACBOOK (3 produk baru)
+
+**M1 -- MacBook Pro 13 M1**
+- slug: macbook-pro-13-m1
+- nama: MacBook Pro 13 M1 (2020)
+- merek: MacBook
+- harga: 11500000
+- hargaTampil: "Rp 11.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Premium"
+- spesifikasi:
+  - prosesor: "Apple M1 (8-core CPU, 8-core GPU)"
+  - ram: "8 GB Unified Memory"
+  - storage: "256 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "13.3 inci Retina IPS (2560x1600)"
+  - os: "macOS Ventura / Sonoma"
+  - baterai: "Health 90%+"
+  - bobot: "1.40 kg"
+  - generasiProsesor: "Apple M1"
+- deskripsi: "MacBook Pro 13 dengan chip M1 dan GPU 8-core -- lebih powerful dari MacBook Air untuk rendering, coding, dan editing video ringan. Layar Retina tajam dan baterai tahan hingga 17 jam."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan MacBook Pro 13 M1. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=21", "picsum.photos/600/400?random=22", "picsum.photos/600/400?random=23"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**M2 -- MacBook Air M2**
+- slug: macbook-air-m2
+- nama: MacBook Air M2 (2022)
+- merek: MacBook
+- harga: 13500000
+- hargaTampil: "Rp 13.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Terbaru"
+- spesifikasi:
+  - prosesor: "Apple M2 (8-core CPU, 8-core GPU)"
+  - ram: "8 GB Unified Memory"
+  - storage: "256 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "13.6 inci Liquid Retina (2560x1664)"
+  - os: "macOS Ventura / Sonoma"
+  - baterai: "Health 92%+"
+  - bobot: "1.24 kg"
+  - generasiProsesor: "Apple M2"
+- deskripsi: "MacBook Air generasi terbaru dengan chip M2. Desain baru tanpa takik, layar Liquid Retina lebih besar, bobot lebih ringan dari M1, dan performa 18% lebih cepat. Pilihan terbaik di kelasnya."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan MacBook Air M2. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=24", "picsum.photos/600/400?random=25", "picsum.photos/600/400?random=26"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**M3 -- MacBook Pro 14 M3**
+- slug: macbook-pro-14-m3
+- nama: MacBook Pro 14 M3 (2023)
+- merek: MacBook
+- harga: 19500000
+- hargaTampil: "Rp 19.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Premium"
+- spesifikasi:
+  - prosesor: "Apple M3 (8-core CPU, 10-core GPU)"
+  - ram: "8 GB Unified Memory"
+  - storage: "512 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "14.2 inci Liquid Retina XDR (3024x1964, 120Hz)"
+  - os: "macOS Sonoma"
+  - baterai: "Health 95%+"
+  - bobot: "1.55 kg"
+  - generasiProsesor: "Apple M3"
+- deskripsi: "MacBook Pro 14 dengan chip M3 terbaru -- layar Liquid Retina XDR 120Hz memukau, performa GPU 10-core untuk editing video 4K dan desain grafis. Unit kondisi sangat baik, hampir seperti baru."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan MacBook Pro 14 M3. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=27", "picsum.photos/600/400?random=28", "picsum.photos/600/400?random=29"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+---
+
+### ASUS (3 produk baru)
+
+**A1 -- ASUS ExpertBook B1400**
+- slug: asus-expertbook-b1400
+- nama: ASUS ExpertBook B1400
+- merek: ASUS
+- harga: 4200000
+- hargaTampil: "Rp 4.200.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: null
+- spesifikasi:
+  - prosesor: "Intel Core i5-1135G7 (Gen 11)"
+  - ram: "8 GB DDR4"
+  - storage: "512 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "14 inci FHD IPS Anti-Glare"
+  - os: "Windows 11 Pro (Lisensi Asli)"
+  - baterai: "Health 83%+"
+  - bobot: "1.45 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "Laptop bisnis ASUS seri ExpertBook yang terkenal tangguh dan tahan lama. Layar anti-glare nyaman di ruangan terang, keyboard backlit, dan desain profesional yang cocok untuk meeting dan presentasi."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan ASUS ExpertBook B1400. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=31", "picsum.photos/600/400?random=32", "picsum.photos/600/400?random=33"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**A2 -- ASUS ROG Strix G15**
+- slug: asus-rog-strix-g15
+- nama: ASUS ROG Strix G15 (2021)
+- merek: ASUS
+- harga: 8500000
+- hargaTampil: "Rp 8.500.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Gaming"
+- spesifikasi:
+  - prosesor: "AMD Ryzen 7 4800H"
+  - ram: "16 GB DDR4"
+  - storage: "512 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "15.6 inci FHD IPS 144Hz"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 78%+"
+  - bobot: "2.30 kg"
+  - generasiProsesor: "AMD Ryzen 7"
+- deskripsi: "Laptop gaming ASUS ROG Strix dengan prosesor AMD Ryzen 7 8-core dan layar 144Hz. Performa kencang untuk gaming, rendering 3D, dan editing video. RAM 16 GB siap untuk multitasking berat."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan ASUS ROG Strix G15. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=34", "picsum.photos/600/400?random=35", "picsum.photos/600/400?random=36"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**A3 -- ASUS ZenBook 14 UX425**
+- slug: asus-zenbook-14-ux425
+- nama: ASUS ZenBook 14 UX425
+- merek: ASUS
+- harga: 5500000
+- hargaTampil: "Rp 5.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: null
+- spesifikasi:
+  - prosesor: "Intel Core i5-1135G7 (Gen 11)"
+  - ram: "8 GB LPDDR4x"
+  - storage: "512 GB SSD NVMe"
+  - tipePenyimpanan: "SSD"
+  - layar: "14 inci FHD IPS NanoEdge (90% screen-to-body)"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 86%+"
+  - bobot: "1.17 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "ZenBook 14 -- laptop premium tipis dan ringan dari ASUS. Bobot hanya 1.17 kg dengan layar NanoEdge bezel tipis yang memukau. Pilihan sempurna untuk profesional dan mahasiswa yang aktif bergerak."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan ASUS ZenBook 14 UX425. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=37", "picsum.photos/600/400?random=38", "picsum.photos/600/400?random=39"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+---
+
+### HP (3 produk baru)
+
+**H1 -- HP EliteBook 840 G8**
+- slug: hp-elitebook-840-g8
+- nama: HP EliteBook 840 G8
+- merek: HP
+- harga: 6500000
+- hargaTampil: "Rp 6.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: null
+- spesifikasi:
+  - prosesor: "Intel Core i5-1135G7 (Gen 11)"
+  - ram: "16 GB DDR4"
+  - storage: "256 GB SSD NVMe"
+  - tipePenyimpanan: "SSD"
+  - layar: "14 inci FHD IPS Anti-Glare"
+  - os: "Windows 11 Pro (Lisensi Asli)"
+  - baterai: "Health 85%+"
+  - bobot: "1.46 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "HP EliteBook 840 G8 -- laptop bisnis kelas enterprise dengan RAM 16 GB. Ketahanan tingkat militer (MIL-STD 810H), webcam IR untuk Windows Hello, dan port lengkap termasuk Thunderbolt 4."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan HP EliteBook 840 G8. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=41", "picsum.photos/600/400?random=42", "picsum.photos/600/400?random=43"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**H2 -- HP ProBook 450 G8**
+- slug: hp-probook-450-g8
+- nama: HP ProBook 450 G8
+- merek: HP
+- harga: 4800000
+- hargaTampil: "Rp 4.800.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Terlaris"
+- spesifikasi:
+  - prosesor: "Intel Core i5-1135G7 (Gen 11)"
+  - ram: "8 GB DDR4"
+  - storage: "256 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "15.6 inci FHD IPS"
+  - os: "Windows 11 Pro (Lisensi Asli)"
+  - baterai: "Health 81%+"
+  - bobot: "1.74 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "HP ProBook 450 G8 -- laptop bisnis layar besar 15.6 inci yang terjangkau. Build quality solid, keyboard nyaman untuk mengetik lama, cocok untuk karyawan, staf administrasi, dan pelajar."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan HP ProBook 450 G8. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=44", "picsum.photos/600/400?random=45", "picsum.photos/600/400?random=46"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**H3 -- HP 14s-dq**
+- slug: hp-14s-dq
+- nama: HP 14s-dq (Intel Celeron)
+- merek: HP
+- harga: 1800000
+- hargaTampil: "Rp 1.800.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Termurah"
+- spesifikasi:
+  - prosesor: "Intel Celeron N4020"
+  - ram: "4 GB DDR4"
+  - storage: "128 GB eMMC"
+  - tipePenyimpanan: "eMMC"
+  - layar: "14 inci HD SVA"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 80%+"
+  - bobot: "1.47 kg"
+  - generasiProsesor: "Intel Celeron"
+- deskripsi: "Laptop entry-level HP dengan harga paling terjangkau. Cocok untuk tugas ringan: browsing, dokumen Office, video call, dan streaming. Pilihan tepat untuk pelajar dengan budget terbatas."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan HP 14s-dq. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=47", "picsum.photos/600/400?random=48", "picsum.photos/600/400?random=49"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+---
+
+### DELL (3 produk baru)
+
+**D1 -- Dell Latitude 5420**
+- slug: dell-latitude-5420
+- nama: Dell Latitude 5420
+- merek: Dell
+- harga: 5800000
+- hargaTampil: "Rp 5.800.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: null
+- spesifikasi:
+  - prosesor: "Intel Core i5-1145G7 (Gen 11)"
+  - ram: "16 GB DDR4"
+  - storage: "256 GB SSD NVMe"
+  - tipePenyimpanan: "SSD"
+  - layar: "14 inci FHD IPS"
+  - os: "Windows 11 Pro (Lisensi Asli)"
+  - baterai: "Health 86%+"
+  - bobot: "1.52 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "Dell Latitude 5420 -- laptop bisnis enterprise dengan RAM 16 GB dan build quality premium Dell yang terkenal. Port lengkap (USB-C Thunderbolt, HDMI, RJ45), fingerprint reader, dan kamera HD terintegrasi."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Dell Latitude 5420. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=51", "picsum.photos/600/400?random=52", "picsum.photos/600/400?random=53"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**D2 -- Dell Inspiron 15 3501**
+- slug: dell-inspiron-15-3501
+- nama: Dell Inspiron 15 3501
+- merek: Dell
+- harga: 3500000
+- hargaTampil: "Rp 3.500.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: null
+- spesifikasi:
+  - prosesor: "Intel Core i3-1115G4 (Gen 11)"
+  - ram: "8 GB DDR4"
+  - storage: "256 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "15.6 inci FHD"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 82%+"
+  - bobot: "1.83 kg"
+  - generasiProsesor: "Intel Core i3"
+- deskripsi: "Dell Inspiron 15 -- laptop harian layar besar yang cocok untuk keluarga, pelajar, dan pekerja kantoran. Prosesor Gen 11, SSD cepat, dan nama besar Dell yang bisa diandalkan."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Dell Inspiron 15 3501. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=54", "picsum.photos/600/400?random=55", "picsum.photos/600/400?random=56"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**D3 -- Dell XPS 13 9310**
+- slug: dell-xps-13-9310
+- nama: Dell XPS 13 9310
+- merek: Dell
+- harga: 10500000
+- hargaTampil: "Rp 10.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Premium"
+- spesifikasi:
+  - prosesor: "Intel Core i7-1185G7 (Gen 11)"
+  - ram: "16 GB LPDDR4x"
+  - storage: "512 GB SSD NVMe"
+  - tipePenyimpanan: "SSD"
+  - layar: "13.4 inci FHD+ InfinityEdge IPS"
+  - os: "Windows 11 Pro (Lisensi Asli)"
+  - baterai: "Health 88%+"
+  - bobot: "1.20 kg"
+  - generasiProsesor: "Intel Core i7"
+- deskripsi: "Dell XPS 13 -- salah satu laptop premium terbaik di dunia. Layar InfinityEdge bezel-less memukau, bobot 1.2 kg, Core i7 Gen 11 dengan RAM 16 GB. Kondisi sangat baik, cocok untuk profesional dan eksekutif."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Dell XPS 13 9310. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=57", "picsum.photos/600/400?random=58", "picsum.photos/600/400?random=59"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+---
+
+### ACER (3 produk baru)
+
+**AC1 -- Acer Aspire 5 A515**
+- slug: acer-aspire-5-a515
+- nama: Acer Aspire 5 A515
+- merek: Acer
+- harga: 3300000
+- hargaTampil: "Rp 3.300.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Terlaris"
+- spesifikasi:
+  - prosesor: "Intel Core i5-1135G7 (Gen 11)"
+  - ram: "8 GB DDR4"
+  - storage: "512 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "15.6 inci FHD IPS"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 81%+"
+  - bobot: "1.70 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "Acer Aspire 5 -- laptop value terbaik di kelasnya. Core i5 Gen 11, storage 512 GB SSD, dan layar FHD 15.6 inci dengan harga yang sangat terjangkau. Pilihan populer untuk pelajar dan mahasiswa."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Acer Aspire 5 A515. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=61", "picsum.photos/600/400?random=62", "picsum.photos/600/400?random=63"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**AC2 -- Acer Swift 3 SF314**
+- slug: acer-swift-3-sf314
+- nama: Acer Swift 3 SF314
+- merek: Acer
+- harga: 4500000
+- hargaTampil: "Rp 4.500.000"
+- kondisi: "Bekas - Kondisi Sangat Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: null
+- spesifikasi:
+  - prosesor: "AMD Ryzen 5 5500U"
+  - ram: "8 GB LPDDR4x"
+  - storage: "512 GB SSD NVMe"
+  - tipePenyimpanan: "SSD"
+  - layar: "14 inci FHD IPS"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 84%+"
+  - bobot: "1.20 kg"
+  - generasiProsesor: "AMD Ryzen 5"
+- deskripsi: "Acer Swift 3 dengan AMD Ryzen 5 -- tipis, ringan (1.2 kg), dan bertenaga. Baterai tahan lama, desain metal premium dengan harga mid-range. Pilihan tepat untuk mobilitas tinggi."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Acer Swift 3 SF314. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=64", "picsum.photos/600/400?random=65", "picsum.photos/600/400?random=66"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+**AC3 -- Acer Nitro 5 AN515**
+- slug: acer-nitro-5-an515
+- nama: Acer Nitro 5 AN515 (2021)
+- merek: Acer
+- harga: 6800000
+- hargaTampil: "Rp 6.800.000"
+- kondisi: "Bekas - Kondisi Baik"
+- garansi: "3 Bulan Garansi Toko"
+- badge: "Gaming"
+- spesifikasi:
+  - prosesor: "Intel Core i5-11400H (Gen 11)"
+  - ram: "8 GB DDR4"
+  - storage: "512 GB SSD"
+  - tipePenyimpanan: "SSD"
+  - layar: "15.6 inci FHD IPS 144Hz"
+  - os: "Windows 11 Home (Lisensi Asli)"
+  - baterai: "Health 77%+"
+  - bobot: "2.30 kg"
+  - generasiProsesor: "Intel Core i5"
+- deskripsi: "Acer Nitro 5 -- laptop gaming entry-level terbaik untuk harganya. Layar 144Hz smooth untuk gaming, Core i5 H-series yang powerful, dan harga yang jauh lebih terjangkau dari laptop gaming baru."
+- pesanWA: "Halo Lotus Computer, saya tertarik dengan Acer Nitro 5 AN515. Apakah masih tersedia?"
+- foto: ["picsum.photos/600/400?random=67", "picsum.photos/600/400?random=68", "picsum.photos/600/400?random=69"]
+- linkShopee: "https://shopee.co.id/lotuscomputer"
+- linkTokopedia: "https://tokopedia.com/lotuscomputer"
+
+---
+
+## C. SEO HALAMAN DETAIL PRODUK BARU
+
+Buat generateMetadata() di setiap page.js produk baru menggunakan pola berikut.
+Data diambil dari lib/products.js berdasarkan slug.
+
+### Lenovo IdeaPad Slim 3 15 (/laptop-bekas/lenovo-ideapad-slim3-15/)
+  title       : "Lenovo IdeaPad Slim 3 15 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual Lenovo IdeaPad Slim 3 bekas bergaransi toko Surabaya. Core i5 Gen 12, RAM 8GB, SSD 512GB, layar 15.6 inci FHD. Harga Rp 3.800.000. Cek stok sekarang!"
+  canonical   : "https://lotuscomputer.com/laptop-bekas/lenovo-ideapad-slim3-15/"
+  og:image    : foto[0] produk (URL Cloudinary atau picsum)
+
+### Lenovo ThinkPad X1 Carbon Gen 9 (/laptop-bekas/lenovo-thinkpad-x1-carbon-gen9/)
+  title       : "Lenovo ThinkPad X1 Carbon Gen 9 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual ThinkPad X1 Carbon Gen 9 bekas Surabaya. Core i7 Gen 11, RAM 16GB, SSD 512GB, bobot 1.13 kg. Harga Rp 9.500.000. Laptop bisnis ultra-tipis premium bergaransi toko."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/lenovo-thinkpad-x1-carbon-gen9/"
+
+### Lenovo ThinkPad L14 Gen 1 (/laptop-bekas/lenovo-thinkpad-l14-gen1/)
+  title       : "Lenovo ThinkPad L14 Gen 1 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual ThinkPad L14 Gen 1 bekas bergaransi toko Surabaya. Core i5 Gen 10, RAM 8GB, SSD 256GB. Harga Rp 3.200.000. Laptop bisnis ThinkPad tangguh harga terjangkau."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/lenovo-thinkpad-l14-gen1/"
+
+### MacBook Pro 13 M1 (/laptop-bekas/macbook-pro-13-m1/)
+  title       : "MacBook Pro 13 M1 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual MacBook Pro 13 M1 2020 bekas bergaransi toko Surabaya. Apple M1, RAM 8GB, SSD 256GB, baterai 90%+. Harga Rp 11.500.000. Cek stok & order via WhatsApp!"
+  canonical   : "https://lotuscomputer.com/laptop-bekas/macbook-pro-13-m1/"
+
+### MacBook Air M2 (/laptop-bekas/macbook-air-m2/)
+  title       : "MacBook Air M2 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual MacBook Air M2 2022 bekas bergaransi toko Surabaya. Apple M2, RAM 8GB, SSD 256GB, layar Liquid Retina. Harga Rp 13.500.000. Kondisi sangat baik, baterai 92%+."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/macbook-air-m2/"
+
+### MacBook Pro 14 M3 (/laptop-bekas/macbook-pro-14-m3/)
+  title       : "MacBook Pro 14 M3 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual MacBook Pro 14 M3 2023 bekas bergaransi Surabaya. Apple M3, SSD 512GB, layar XDR 120Hz. Harga Rp 19.500.000. Kondisi hampir baru, baterai 95%+."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/macbook-pro-14-m3/"
+
+### ASUS ExpertBook B1400 (/laptop-bekas/asus-expertbook-b1400/)
+  title       : "ASUS ExpertBook B1400 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual ASUS ExpertBook B1400 bekas bergaransi Surabaya. Core i5 Gen 11, RAM 8GB, SSD 512GB, Windows 11 Pro. Harga Rp 4.200.000. Laptop bisnis tangguh bergaransi toko."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/asus-expertbook-b1400/"
+
+### ASUS ROG Strix G15 (/laptop-bekas/asus-rog-strix-g15/)
+  title       : "ASUS ROG Strix G15 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual ASUS ROG Strix G15 bekas bergaransi Surabaya. Ryzen 7, RAM 16GB, SSD 512GB, layar 144Hz. Harga Rp 8.500.000. Laptop gaming bergaransi toko, cek stok sekarang!"
+  canonical   : "https://lotuscomputer.com/laptop-bekas/asus-rog-strix-g15/"
+
+### ASUS ZenBook 14 UX425 (/laptop-bekas/asus-zenbook-14-ux425/)
+  title       : "ASUS ZenBook 14 UX425 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual ASUS ZenBook 14 UX425 bekas bergaransi Surabaya. Core i5 Gen 11, RAM 8GB, SSD 512GB, bobot 1.17 kg. Harga Rp 5.500.000. Laptop tipis premium kondisi sangat baik."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/asus-zenbook-14-ux425/"
+
+### HP EliteBook 840 G8 (/laptop-bekas/hp-elitebook-840-g8/)
+  title       : "HP EliteBook 840 G8 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual HP EliteBook 840 G8 bekas bergaransi Surabaya. Core i5 Gen 11, RAM 16GB, SSD 256GB, Windows 11 Pro. Harga Rp 6.500.000. Laptop bisnis enterprise bergaransi toko."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/hp-elitebook-840-g8/"
+
+### HP ProBook 450 G8 (/laptop-bekas/hp-probook-450-g8/)
+  title       : "HP ProBook 450 G8 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual HP ProBook 450 G8 bekas bergaransi Surabaya. Core i5 Gen 11, RAM 8GB, SSD 256GB, layar 15.6 inci. Harga Rp 4.800.000. Laptop bisnis HP bergaransi toko Surabaya."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/hp-probook-450-g8/"
+
+### HP 14s-dq (/laptop-bekas/hp-14s-dq/)
+  title       : "HP 14s-dq Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual HP 14s-dq bekas bergaransi Surabaya. Intel Celeron, RAM 4GB, layar 14 inci. Harga Rp 1.800.000. Laptop murah bergaransi toko, cocok untuk pelajar budget terbatas."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/hp-14s-dq/"
+
+### Dell Latitude 5420 (/laptop-bekas/dell-latitude-5420/)
+  title       : "Dell Latitude 5420 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual Dell Latitude 5420 bekas bergaransi Surabaya. Core i5 Gen 11, RAM 16GB, SSD 256GB, Windows 11 Pro. Harga Rp 5.800.000. Laptop bisnis Dell enterprise bergaransi toko."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/dell-latitude-5420/"
+
+### Dell Inspiron 15 3501 (/laptop-bekas/dell-inspiron-15-3501/)
+  title       : "Dell Inspiron 15 3501 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual Dell Inspiron 15 3501 bekas bergaransi Surabaya. Core i3 Gen 11, RAM 8GB, SSD 256GB, layar 15.6 inci. Harga Rp 3.500.000. Laptop harian Dell bergaransi toko."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/dell-inspiron-15-3501/"
+
+### Dell XPS 13 9310 (/laptop-bekas/dell-xps-13-9310/)
+  title       : "Dell XPS 13 9310 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual Dell XPS 13 9310 bekas bergaransi Surabaya. Core i7 Gen 11, RAM 16GB, SSD 512GB, layar InfinityEdge. Harga Rp 10.500.000. Laptop premium Dell kondisi sangat baik."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/dell-xps-13-9310/"
+
+### Acer Aspire 5 A515 (/laptop-bekas/acer-aspire-5-a515/)
+  title       : "Acer Aspire 5 A515 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual Acer Aspire 5 A515 bekas bergaransi Surabaya. Core i5 Gen 11, RAM 8GB, SSD 512GB, layar 15.6 inci FHD. Harga Rp 3.300.000. Laptop murah bergaransi toko Surabaya."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/acer-aspire-5-a515/"
+
+### Acer Swift 3 SF314 (/laptop-bekas/acer-swift-3-sf314/)
+  title       : "Acer Swift 3 SF314 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual Acer Swift 3 SF314 bekas bergaransi Surabaya. AMD Ryzen 5, RAM 8GB, SSD 512GB, bobot 1.2 kg. Harga Rp 4.500.000. Laptop tipis ringan bergaransi toko Surabaya."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/acer-swift-3-sf314/"
+
+### Acer Nitro 5 AN515 (/laptop-bekas/acer-nitro-5-an515/)
+  title       : "Acer Nitro 5 AN515 Bekas Bergaransi Surabaya | Lotus Computer"
+  description : "Jual Acer Nitro 5 AN515 bekas bergaransi Surabaya. Core i5 H-series, RAM 8GB, SSD 512GB, layar 144Hz. Harga Rp 6.800.000. Laptop gaming bergaransi toko, harga terjangkau."
+  canonical   : "https://lotuscomputer.com/laptop-bekas/acer-nitro-5-an515/"
+
+---
+
+## D. SCHEMA PRODUCT -- TEMPLATE
+
+Tambahkan schema ini di setiap halaman detail produk baru.
+Ganti nilai dalam [kurung] dengan data produk masing-masing dari lib/products.js.
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "[nama produk]",
+  "description": "[deskripsi produk]",
+  "brand": {
+    "@type": "Brand",
+    "name": "[Lenovo / Apple / ASUS / HP / Dell / Acer]"
+  },
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "IDR",
+    "price": "[harga dalam angka tanpa titik, contoh: 3800000]",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/UsedCondition",
+    "seller": {
+      "@type": "LocalBusiness",
+      "name": "Lotus Computer",
+      "url": "https://lotuscomputer.com"
+    }
+  }
+}
+```
+
+PENTING -- 2 tambahan dari schema produk sebelumnya:
+1. "itemCondition": "https://schema.org/UsedCondition" -- wajib ditambahkan karena semua produk adalah laptop bekas. Ini memberi sinyal ke Google bahwa produk adalah barang second, menghindari mismatch ekspektasi pembeli.
+2. Pastikan "price" berupa angka (integer), bukan string dengan "Rp" -- pakai field hargaTampil hanya untuk tampilan UI.
+
+---
+
+## E. SITEMAP -- UPDATE
+
+Tambahkan 18 URL berikut ke app/sitemap.js.
+Gunakan changeFrequency: 'weekly' dan priority: 0.8 untuk semua halaman produk.
+
+/laptop-bekas/lenovo-ideapad-slim3-15/
+/laptop-bekas/lenovo-thinkpad-x1-carbon-gen9/
+/laptop-bekas/lenovo-thinkpad-l14-gen1/
+/laptop-bekas/macbook-pro-13-m1/
+/laptop-bekas/macbook-air-m2/
+/laptop-bekas/macbook-pro-14-m3/
+/laptop-bekas/asus-expertbook-b1400/
+/laptop-bekas/asus-rog-strix-g15/
+/laptop-bekas/asus-zenbook-14-ux425/
+/laptop-bekas/hp-elitebook-840-g8/
+/laptop-bekas/hp-probook-450-g8/
+/laptop-bekas/hp-14s-dq/
+/laptop-bekas/dell-latitude-5420/
+/laptop-bekas/dell-inspiron-15-3501/
+/laptop-bekas/dell-xps-13-9310/
+/laptop-bekas/acer-aspire-5-a515/
+/laptop-bekas/acer-swift-3-sf314/
+/laptop-bekas/acer-nitro-5-an515/
+
+Total sitemap setelah update: 26 halaman
+(8 halaman lama + 3 produk lama + 18 produk baru = 29 -- cek ulang apakah ada halaman yang dihapus sebelumnya)
+
+---
+
+## F. FILTER POPUP -- HALAMAN KATALOG (app/laptop-bekas/page.js)
+
+### Konsep UI Filter
+Tambahkan tombol "Filter & Urutkan" di atas grid katalog.
+Saat diklik, muncul modal/popup overlay berisi semua opsi filter.
+Di bawah opsi ada tombol "Terapkan Filter" dan "Reset".
+Filter bekerja client-side (useState + useMemo) -- tidak perlu request ke server karena data sudah ada di lib/products.js.
+
+### Opsi Filter dalam Popup
+
+**Urutkan Harga**
+- Harga: Termurah Dulu
+- Harga: Termahal Dulu
+
+**Filter Merek** (checkbox, bisa pilih lebih dari satu)
+- Lenovo
+- MacBook
+- ASUS
+- HP
+- Dell
+- Acer
+
+**Filter RAM** (checkbox)
+- 4 GB
+- 8 GB
+- 16 GB
+- 32 GB
+
+**Filter Prosesor** (checkbox)
+- Intel Celeron
+- Intel Core i3
+- Intel Core i5
+- Intel Core i7
+- Intel Core i9
+- AMD Ryzen 5
+- AMD Ryzen 7
+- Apple M1
+- Apple M2
+- Apple M3
+
+**Filter Storage** (checkbox)
+- 128 GB (eMMC)
+- 256 GB (SSD)
+- 512 GB (SSD)
+- 1 TB (SSD)
+
+### Struktur field di lib/products.js yang dipakai filter
+Filter membaca field berikut dari setiap produk:
+- merek             --> Filter Merek
+- harga             --> Sortir Harga (angka integer, bukan string)
+- spesifikasi.ram   --> Filter RAM (contoh nilai: "8 GB DDR4" -- parse angka di depannya)
+- spesifikasi.generasiProsesor  --> Filter Prosesor (field baru, tambahkan ke semua produk)
+- spesifikasi.tipePenyimpanan   --> Filter Storage (nilai: "SSD" atau "eMMC")
+- spesifikasi.storage           --> Filter Storage kapasitas (parse angka: "512 GB SSD" -> 512)
+
+### Logika filter (pseudocode untuk Claude Code)
+```
+filteredProducts = products.filter(p => {
+  if (selectedMerek.length > 0 && !selectedMerek.includes(p.merek)) return false
+  if (selectedRAM.length > 0 && !selectedRAM.some(r => p.spesifikasi.ram.startsWith(r))) return false
+  if (selectedProsesor.length > 0 && !selectedProsesor.includes(p.spesifikasi.generasiProsesor)) return false
+  if (selectedStorage.length > 0 && !selectedStorage.some(s => p.spesifikasi.storage.includes(s))) return false
+  return true
+})
+
+if (sortHarga === 'termurah') filteredProducts.sort((a, b) => a.harga - b.harga)
+if (sortHarga === 'termahal') filteredProducts.sort((a, b) => b.harga - a.harga)
+```
+
+### Tampilan aktif filter
+Setelah Apply, tampilkan chip/tag di atas grid yang menunjukkan filter aktif.
+Contoh: [Lenovo x] [8 GB x] [Termurah x]
+Setiap chip bisa diklik untuk menghapus filter tersebut satu per satu.
+
+---
+
+## G. FIELD BARU DI lib/products.js -- CHECKLIST
+
+Pastikan SEMUA produk (lama dan baru) memiliki field berikut agar filter berjalan benar:
+
+Field yang ditambahkan di versi ini (cek produk lama, tambahkan jika belum ada):
+- merek: "Lenovo" / "MacBook" / "ASUS" / "HP" / "Dell" / "Acer"
+- harga: [integer tanpa titik, contoh: 4500000]
+- spesifikasi.generasiProsesor: [string, contoh: "Intel Core i5" / "Apple M1" / "AMD Ryzen 7"]
+- spesifikasi.tipePenyimpanan: [string: "SSD" / "eMMC" / "HDD"]
+
+Update produk LAMA yang sudah ada:
+- Lenovo ThinkPad E14 Gen 2: tambah merek: "Lenovo", harga: 4500000, generasiProsesor: "Intel Core i5", tipePenyimpanan: "SSD"
+- MacBook Air M1: tambah merek: "MacBook", harga: 8900000, generasiProsesor: "Apple M1", tipePenyimpanan: "SSD"
+- ASUS VivoBook 14: tambah merek: "ASUS", harga: 3200000, generasiProsesor: "Intel Core i3", tipePenyimpanan: "SSD"
+
+---
+
+*Dokumen tambahan untuk Lotus Computer Website.*
+*Terapkan setelah website dari Prompt-lotus-computer.txt sudah jadi.*
+*Total produk setelah update: 21 (3 lama + 18 baru)*

@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/laptop-bekas/page": "app/laptop-bekas/page.js",
+  "/laptop-bekas/[slug]/page": "app/laptop-bekas/[slug]/page.js",
+  "/kontak/page": "app/kontak/page.js",
+  "/tentang-kami/page": "app/tentang-kami/page.js",
+  "/page": "app/page.js",
+  "/sewa-laptop/page": "app/sewa-laptop/page.js"
+}

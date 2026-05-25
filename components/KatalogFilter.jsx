@@ -152,7 +152,7 @@ export default function KatalogFilter({ products }) {
       )}
 
       {/* Product grid */}
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {filtered.length > 0 ? (
           filtered.map((product) => <ProductCard key={product.slug} product={product} />)
         ) : (
@@ -278,11 +278,16 @@ function FilterSection({ title, children }) {
 function CheckOption({ label, checked, onChange }) {
   return (
     <label className="flex items-center gap-3 cursor-pointer group">
+      <input
+        type="checkbox"
+        className="sr-only"
+        checked={checked}
+        onChange={onChange}
+      />
       <div
         className={`w-5 h-5 rounded border-2 flex items-center justify-center shrink-0 transition-colors ${
           checked ? 'bg-[#0A1628] border-[#0A1628]' : 'border-gray-300 group-hover:border-[#0A1628]'
         }`}
-        onClick={onChange}
       >
         {checked && (
           <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24">
@@ -290,7 +295,6 @@ function CheckOption({ label, checked, onChange }) {
           </svg>
         )}
       </div>
-      <input type="checkbox" className="sr-only" checked={checked} onChange={onChange} />
       <span className="text-sm text-gray-700 group-hover:text-[#0A1628] transition-colors">{label}</span>
     </label>
   )
@@ -299,15 +303,14 @@ function CheckOption({ label, checked, onChange }) {
 function RadioOption({ label, checked, onChange }) {
   return (
     <label className="flex items-center gap-3 cursor-pointer group">
+      <input type="radio" className="sr-only" checked={checked} onChange={onChange} />
       <div
         className={`w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors ${
           checked ? 'border-[#0A1628]' : 'border-gray-300 group-hover:border-[#0A1628]'
         }`}
-        onClick={onChange}
       >
         {checked && <div className="w-2.5 h-2.5 rounded-full bg-[#0A1628]" />}
       </div>
-      <input type="radio" className="sr-only" checked={checked} onChange={onChange} />
       <span className="text-sm text-gray-700 group-hover:text-[#0A1628] transition-colors">{label}</span>
     </label>
   )

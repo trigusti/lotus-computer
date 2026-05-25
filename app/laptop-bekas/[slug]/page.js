@@ -265,7 +265,7 @@ export default function ProductDetailPage({ params }) {
         <section className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="font-heading font-bold text-[#0F1B2D] text-2xl mb-8">Produk Lainnya</h2>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-2 max-w-3xl gap-6">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
               {otherProducts.map((p) => (
                 <ProductCard key={p.slug} product={p} />
               ))}
